@@ -13,6 +13,14 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+
+<img width="457" height="196" alt="m1,1" src="https://github.com/user-attachments/assets/fe7c7fdd-19f1-468c-a1b8-bc6ece257b6b" />
+
+
 ## Output
+
+
+<img width="930" height="226" alt="m1 1o" src="https://github.com/user-attachments/assets/b61de5df-0d47-4768-b19e-e05ffedb68ff" />
+
 
 ## Result
